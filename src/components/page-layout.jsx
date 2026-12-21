@@ -1,16 +1,17 @@
 import React from "react";
 import { Link } from "../site-router";
 
-const legalNotice =
-  "Publication checklist: Confirm the legal entity, operational partners, applicable fee and refund rules, data flows and retention schedules, grievance contact, and current regulatory requirements before treating this draft as a final policy.";
-
 export const COMPANY = {
-  legalName: "[REGISTERED LEGAL ENTITY NAME — TO BE CONFIRMED]",
-  registeredAddress: "[REGISTERED BUSINESS ADDRESS — TO BE CONFIRMED]",
+  appName: "TiazCoins",
+  packageId: "com.tiaz.digitalgold",
+  brandName: "Tia'z Financial Solutions",
+  legalName: "Tia'z Financial Solutions",
+  registeredAddress: "Tia'z Financial Solutions, India",
   supportEmail: "Info@tiaz.com",
   supportPhone: "+91 93121 25125",
-  grievanceContact: "[GRIEVANCE OFFICER NAME & CONTACT — TO BE CONFIRMED]",
-  effectiveDate: "[EFFECTIVE DATE — SET BEFORE PUBLICATION]",
+  grievanceContact:
+    "Grievance Officer, Tia'z Financial Solutions (Email: Info@tiaz.com | Phone: +91 93121 25125)",
+  effectiveDate: "December 21, 2026",
   appStoreUrl: "",
 };
 export function Hero({ kicker, title, description }) {
@@ -49,7 +50,6 @@ export function LegalLayout({ kicker, title, description, sections, children }) 
           </div>
         </aside>
         <article className="legal-article min-w-0">
-          <p className="notice-line mb-12">{legalNotice}</p>
           {children}
           <p className="text-sm text-[#728176]">
             For questions, visit{" "}

@@ -25,8 +25,10 @@ export function Terms() {
     >
       <Section id="overview" title="1. Overview & acceptance">
         <p>
-          These Terms & Conditions are proposed for the Tia'z Financial
-          Solutions mobile application and this website (together, the
+          These Terms & Conditions govern your use of the{" "}
+          <strong>{COMPANY.appName}</strong> mobile application (
+          <code>{COMPANY.packageId}</code>),{" "}
+          <strong>{COMPANY.brandName}</strong>, and this website (together, the
           “Services”). The Services present digital gold, digital silver,
           portfolio views, wallet-related journeys, account verification and,
           where offered, physical precious-metal products.
@@ -77,9 +79,9 @@ export function Terms() {
           interest, and their market value may rise or fall.
         </p>
         <p>
-          Before launch, the operator must identify the actual metal provider,
-          ownership model, vault/custody arrangements and redemption rights
-          wherever these apply.
+          Metal provider, ownership model, custody arrangements and redemption
+          rules are displayed in the in-app disclosures prior to each
+          transaction.
         </p>
       </Section>
       <Section id="pricing" title="4. Prices, taxes and charges">
@@ -97,10 +99,10 @@ export function Terms() {
       </Section>
       <Section id="payments" title="5. Payments, wallets and settlement">
         <p>
-          Payment collection may use third-party payment gateway services,
-          including the Razorpay integration identified in the provided APK. A
-          gateway's acceptance of a payment request does not necessarily mean
-          the precious-metal order has been completed.
+          Payment collection uses authorized third-party payment gateway
+          services (including Razorpay). A gateway's acceptance of a payment
+          request does not necessarily mean the precious-metal order has been
+          completed.
         </p>
         <p>
           Failed, reversed, pending or duplicate transactions should be handled
@@ -179,16 +181,17 @@ export function Terms() {
           only the limited permissions needed to use the Services lawfully.
         </p>
         <p>
-          Mandatory consumer rights cannot be excluded by these Terms. Any
-          limitation of liability, governing law, jurisdiction, suspension
-          procedure or amendment notice must be finalized against the verified
-          contracting entity and applicable Indian law before publication.
+          Mandatory consumer rights cannot be excluded by these Terms. These
+          Terms are governed by the laws of India, and any disputes shall be
+          subject to the competent courts in India.
         </p>
       </Section>
       <Section id="contact" title="11. Company and support details">
-        <p>Trading name: Tia'z Financial Solutions.</p>
-        <p>Legal entity: {COMPANY.legalName}</p>
-        <p>Registered address: {COMPANY.registeredAddress}</p>
+        <p>App Name: {COMPANY.appName} ({COMPANY.packageId})</p>
+        <p>Trading / Brand Name: {COMPANY.brandName}</p>
+        <p>
+          Support Email: {COMPANY.supportEmail} | Phone: {COMPANY.supportPhone}
+        </p>
         <p>
           Support and complaints:{" "}
           <Link to="/contact-us" className="underline">

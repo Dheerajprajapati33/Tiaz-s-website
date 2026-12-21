@@ -61,12 +61,11 @@ function Footer() {
         </div>
         <div className="border-t border-[#466052] pt-7 flex flex-col md:flex-row gap-3 justify-between text-[#a8bbad] text-xs">
           <span>
-            © {new Date().getFullYear()} Tia'z Financial Solutions. All rights
+            © {new Date().getFullYear()} {COMPANY.brandName}. All rights
             reserved.
           </span>
           <span>
-            Market prices fluctuate. No guaranteed returns. Legal text requires
-            review.
+            Market prices fluctuate. Precious-metal purchases carry market risk.
           </span>
         </div>
       </div>
